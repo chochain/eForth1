@@ -594,7 +594,7 @@ int assemble(U8 *rom)
     IU iAHEAD = _IMMED("AHEAD", COMPI, opBRAN, HERE, BYTE, 0, COMMA, EXIT);
     IU iAGAIN = _IMMED("AGAIN", COMPI, opBRAN, COMMA, EXIT);
     _IMMED("BEGIN", HERE, EXIT);
-    _IMMED("UNTIL", COMPI, opQBRAN, EXIT);
+    _IMMED("UNTIL", COMPI, opQBRAN, COMMA, EXIT);
     ///
     ///> * f IF...THEN, f IF...ELSE...THEN
     ///
